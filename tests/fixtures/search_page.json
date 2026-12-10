@@ -1,0 +1,650 @@
+{
+  "results": [
+    {
+      "description": "Product Recall for Various Fragrances sold by Savers Health and Beauty presenting a serious chemical risk.",
+      "format": "product_safety_alert_report_recall",
+      "link": "/product-safety-alerts-reports-recalls/product-recall-various-fragrances-sold-by-savers-health-and-beauty-2605-0070",
+      "organisations": [
+        {
+          "organisation_type": "sub_organisation",
+          "organisation_state": "live",
+          "superseding_organisations": [],
+          "acronym": "",
+          "content_id": "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752",
+          "link": "/government/organisations/office-for-product-safety-and-standards",
+          "parent_organisations": [
+            "department-for-business-innovation-science-and-trade"
+          ],
+          "superseded_organisations": [
+            "regulatory-delivery"
+          ],
+          "analytics_identifier": "OT1246",
+          "title": "Office for Product Safety and Standards",
+          "organisation_crest": "dbt",
+          "organisation_brand": "uk-trade-investment",
+          "child_organisations": [],
+          "logo_formatted_title": "Office for Product <br/>Safety &amp; Standards",
+          "slug": "office-for-product-safety-and-standards",
+          "public_timestamp": "2026-10-14T10:11:34Z"
+        }
+      ],
+      "public_timestamp": "2026-05-18T08:50:14Z",
+      "title": "Product Recall: Various Fragrances sold by Savers Health and Beauty (2605-0070)",
+      "topical_events": [],
+      "organisation_content_ids": [
+        "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752"
+      ],
+      "expanded_organisations": [
+        {
+          "organisation_type": "sub_organisation",
+          "organisation_state": "live",
+          "superseding_organisations": [],
+          "acronym": "",
+          "content_id": "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752",
+          "link": "/government/organisations/office-for-product-safety-and-standards",
+          "parent_organisations": [
+            "department-for-business-innovation-science-and-trade"
+          ],
+          "superseded_organisations": [
+            "regulatory-delivery"
+          ],
+          "analytics_identifier": "OT1246",
+          "title": "Office for Product Safety and Standards",
+          "organisation_crest": "dbt",
+          "organisation_brand": "uk-trade-investment",
+          "child_organisations": [],
+          "logo_formatted_title": "Office for Product <br/>Safety &amp; Standards",
+          "slug": "office-for-product-safety-and-standards",
+          "public_timestamp": "2026-10-14T10:11:34Z"
+        }
+      ],
+      "index": "govuk",
+      "es_score": null,
+      "_id": "/product-safety-alerts-reports-recalls/product-recall-various-fragrances-sold-by-savers-health-and-beauty-2605-0070",
+      "elasticsearch_type": "product_safety_alert_report_recall",
+      "document_type": "product_safety_alert_report_recall"
+    },
+    {
+      "description": "Product Safety Report for Cube Squeeze Ball presenting a chemical risk. ",
+      "format": "product_safety_alert_report_recall",
+      "link": "/product-safety-alerts-reports-recalls/product-safety-report-cube-squeeze-ball-2609-0078",
+      "organisations": [
+        {
+          "organisation_type": "sub_organisation",
+          "organisation_state": "live",
+          "superseding_organisations": [],
+          "acronym": "",
+          "content_id": "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752",
+          "link": "/government/organisations/office-for-product-safety-and-standards",
+          "parent_organisations": [
+            "department-for-business-innovation-science-and-trade"
+          ],
+          "superseded_organisations": [
+            "regulatory-delivery"
+          ],
+          "analytics_identifier": "OT1246",
+          "title": "Office for Product Safety and Standards",
+          "organisation_crest": "dbt",
+          "organisation_brand": "uk-trade-investment",
+          "child_organisations": [],
+          "logo_formatted_title": "Office for Product <br/>Safety &amp; Standards",
+          "slug": "office-for-product-safety-and-standards",
+          "public_timestamp": "2026-10-14T10:11:34Z"
+        }
+      ],
+      "public_timestamp": "2026-11-06T15:03:14Z",
+      "title": "Product Safety Report: Cube Squeeze Ball sold via Amazon (2609-0078)",
+      "topical_events": [],
+      "organisation_content_ids": [
+        "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752"
+      ],
+      "expanded_organisations": [
+        {
+          "organisation_type": "sub_organisation",
+          "organisation_state": "live",
+          "superseding_organisations": [],
+          "acronym": "",
+          "content_id": "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752",
+          "link": "/government/organisations/office-for-product-safety-and-standards",
+          "parent_organisations": [
+            "department-for-business-innovation-science-and-trade"
+          ],
+          "superseded_organisations": [
+            "regulatory-delivery"
+          ],
+          "analytics_identifier": "OT1246",
+          "title": "Office for Product Safety and Standards",
+          "organisation_crest": "dbt",
+          "organisation_brand": "uk-trade-investment",
+          "child_organisations": [],
+          "logo_formatted_title": "Office for Product <br/>Safety &amp; Standards",
+          "slug": "office-for-product-safety-and-standards",
+          "public_timestamp": "2026-10-14T10:11:34Z"
+        }
+      ],
+      "index": "govuk",
+      "es_score": null,
+      "_id": "/product-safety-alerts-reports-recalls/product-safety-report-cube-squeeze-ball-2609-0078",
+      "elasticsearch_type": "product_safety_alert_report_recall",
+      "document_type": "product_safety_alert_report_recall"
+    },
+    {
+      "description": "Product Safety Report for Salted Butter 4oz Squishy presenting a high chemical risk.",
+      "format": "product_safety_alert_report_recall",
+      "link": "/product-safety-alerts-reports-recalls/product-safety-report-salted-butter-4oz-squishy-2609-0019a",
+      "organisations": [
+        {
+          "organisation_type": "sub_organisation",
+          "organisation_state": "live",
+          "superseding_organisations": [],
+          "acronym": "",
+          "content_id": "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752",
+          "link": "/government/organisations/office-for-product-safety-and-standards",
+          "parent_organisations": [
+            "department-for-business-innovation-science-and-trade"
+          ],
+          "superseded_organisations": [
+            "regulatory-delivery"
+          ],
+          "analytics_identifier": "OT1246",
+          "title": "Office for Product Safety and Standards",
+          "organisation_crest": "dbt",
+          "organisation_brand": "uk-trade-investment",
+          "child_organisations": [],
+          "logo_formatted_title": "Office for Product <br/>Safety &amp; Standards",
+          "slug": "office-for-product-safety-and-standards",
+          "public_timestamp": "2026-10-14T10:11:34Z"
+        }
+      ],
+      "public_timestamp": "2026-09-15T15:16:15Z",
+      "title": "Product Safety Report: Salted Butter 4oz Squishy (2609-0019a)",
+      "topical_events": [],
+      "organisation_content_ids": [
+        "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752"
+      ],
+      "expanded_organisations": [
+        {
+          "organisation_type": "sub_organisation",
+          "organisation_state": "live",
+          "superseding_organisations": [],
+          "acronym": "",
+          "content_id": "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752",
+          "link": "/government/organisations/office-for-product-safety-and-standards",
+          "parent_organisations": [
+            "department-for-business-innovation-science-and-trade"
+          ],
+          "superseded_organisations": [
+            "regulatory-delivery"
+          ],
+          "analytics_identifier": "OT1246",
+          "title": "Office for Product Safety and Standards",
+          "organisation_crest": "dbt",
+          "organisation_brand": "uk-trade-investment",
+          "child_organisations": [],
+          "logo_formatted_title": "Office for Product <br/>Safety &amp; Standards",
+          "slug": "office-for-product-safety-and-standards",
+          "public_timestamp": "2026-10-14T10:11:34Z"
+        }
+      ],
+      "index": "govuk",
+      "es_score": null,
+      "_id": "/product-safety-alerts-reports-recalls/product-safety-report-salted-butter-4oz-squishy-2609-0019a",
+      "elasticsearch_type": "product_safety_alert_report_recall",
+      "document_type": "product_safety_alert_report_recall"
+    },
+    {
+      "description": "Product Safety Report for hahaland Baby Tissue Box Toy presenting a serious risk of strangulation. ",
+      "format": "product_safety_alert_report_recall",
+      "link": "/product-safety-alerts-reports-recalls/product-safety-report-hahaland-baby-tissue-box-toy-sold-via-amazon-2609-0079",
+      "organisations": [
+        {
+          "organisation_type": "sub_organisation",
+          "organisation_state": "live",
+          "superseding_organisations": [],
+          "acronym": "",
+          "content_id": "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752",
+          "link": "/government/organisations/office-for-product-safety-and-standards",
+          "parent_organisations": [
+            "department-for-business-innovation-science-and-trade"
+          ],
+          "superseded_organisations": [
+            "regulatory-delivery"
+          ],
+          "analytics_identifier": "OT1246",
+          "title": "Office for Product Safety and Standards",
+          "organisation_crest": "dbt",
+          "organisation_brand": "uk-trade-investment",
+          "child_organisations": [],
+          "logo_formatted_title": "Office for Product <br/>Safety &amp; Standards",
+          "slug": "office-for-product-safety-and-standards",
+          "public_timestamp": "2026-10-14T10:11:34Z"
+        }
+      ],
+      "public_timestamp": "2026-10-01T13:02:12Z",
+      "title": "Product Safety Report: hahaland Baby Tissue Box Toy sold via Amazon (2609-0079)",
+      "topical_events": [],
+      "organisation_content_ids": [
+        "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752"
+      ],
+      "expanded_organisations": [
+        {
+          "organisation_type": "sub_organisation",
+          "organisation_state": "live",
+          "superseding_organisations": [],
+          "acronym": "",
+          "content_id": "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752",
+          "link": "/government/organisations/office-for-product-safety-and-standards",
+          "parent_organisations": [
+            "department-for-business-innovation-science-and-trade"
+          ],
+          "superseded_organisations": [
+            "regulatory-delivery"
+          ],
+          "analytics_identifier": "OT1246",
+          "title": "Office for Product Safety and Standards",
+          "organisation_crest": "dbt",
+          "organisation_brand": "uk-trade-investment",
+          "child_organisations": [],
+          "logo_formatted_title": "Office for Product <br/>Safety &amp; Standards",
+          "slug": "office-for-product-safety-and-standards",
+          "public_timestamp": "2026-10-14T10:11:34Z"
+        }
+      ],
+      "index": "govuk",
+      "es_score": null,
+      "_id": "/product-safety-alerts-reports-recalls/product-safety-report-hahaland-baby-tissue-box-toy-sold-via-amazon-2609-0079",
+      "elasticsearch_type": "product_safety_alert_report_recall",
+      "document_type": "product_safety_alert_report_recall"
+    },
+    {
+      "description": "Product Recall for Wednesday Addams Costume sold via eBay presenting a serious risk of burns.",
+      "format": "product_safety_alert_report_recall",
+      "link": "/product-safety-alerts-reports-recalls/product-safety-report-wednesday-addams-costume-sold-via-ebay-2609-0105",
+      "organisations": [
+        {
+          "organisation_type": "sub_organisation",
+          "organisation_state": "live",
+          "superseding_organisations": [],
+          "acronym": "",
+          "content_id": "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752",
+          "link": "/government/organisations/office-for-product-safety-and-standards",
+          "parent_organisations": [
+            "department-for-business-innovation-science-and-trade"
+          ],
+          "superseded_organisations": [
+            "regulatory-delivery"
+          ],
+          "analytics_identifier": "OT1246",
+          "title": "Office for Product Safety and Standards",
+          "organisation_crest": "dbt",
+          "organisation_brand": "uk-trade-investment",
+          "child_organisations": [],
+          "logo_formatted_title": "Office for Product <br/>Safety &amp; Standards",
+          "slug": "office-for-product-safety-and-standards",
+          "public_timestamp": "2026-10-14T10:11:34Z"
+        }
+      ],
+      "public_timestamp": "2026-11-05T16:55:38Z",
+      "title": "Product Recall: Wednesday Addams Costume sold via eBay (2609-0105)",
+      "topical_events": [],
+      "organisation_content_ids": [
+        "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752"
+      ],
+      "expanded_organisations": [
+        {
+          "organisation_type": "sub_organisation",
+          "organisation_state": "live",
+          "superseding_organisations": [],
+          "acronym": "",
+          "content_id": "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752",
+          "link": "/government/organisations/office-for-product-safety-and-standards",
+          "parent_organisations": [
+            "department-for-business-innovation-science-and-trade"
+          ],
+          "superseded_organisations": [
+            "regulatory-delivery"
+          ],
+          "analytics_identifier": "OT1246",
+          "title": "Office for Product Safety and Standards",
+          "organisation_crest": "dbt",
+          "organisation_brand": "uk-trade-investment",
+          "child_organisations": [],
+          "logo_formatted_title": "Office for Product <br/>Safety &amp; Standards",
+          "slug": "office-for-product-safety-and-standards",
+          "public_timestamp": "2026-10-14T10:11:34Z"
+        }
+      ],
+      "index": "govuk",
+      "es_score": null,
+      "_id": "/product-safety-alerts-reports-recalls/product-safety-report-wednesday-addams-costume-sold-via-ebay-2609-0105",
+      "elasticsearch_type": "product_safety_alert_report_recall",
+      "document_type": "product_safety_alert_report_recall"
+    },
+    {
+      "description": "Product Recall for Squeezy Dumplings presenting a serious chemical risk.",
+      "format": "product_safety_alert_report_recall",
+      "link": "/product-safety-alerts-reports-recalls/product-recall-squeezy-dumplings-2606-0196",
+      "organisations": [
+        {
+          "organisation_type": "sub_organisation",
+          "organisation_state": "live",
+          "superseding_organisations": [],
+          "acronym": "",
+          "content_id": "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752",
+          "link": "/government/organisations/office-for-product-safety-and-standards",
+          "parent_organisations": [
+            "department-for-business-innovation-science-and-trade"
+          ],
+          "superseded_organisations": [
+            "regulatory-delivery"
+          ],
+          "analytics_identifier": "OT1246",
+          "title": "Office for Product Safety and Standards",
+          "organisation_crest": "dbt",
+          "organisation_brand": "uk-trade-investment",
+          "child_organisations": [],
+          "logo_formatted_title": "Office for Product <br/>Safety &amp; Standards",
+          "slug": "office-for-product-safety-and-standards",
+          "public_timestamp": "2026-10-14T10:11:34Z"
+        }
+      ],
+      "public_timestamp": "2026-06-25T09:58:38Z",
+      "title": "Product Recall: Squeezy Dumplings (2606-0196)",
+      "topical_events": [],
+      "organisation_content_ids": [
+        "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752"
+      ],
+      "expanded_organisations": [
+        {
+          "organisation_type": "sub_organisation",
+          "organisation_state": "live",
+          "superseding_organisations": [],
+          "acronym": "",
+          "content_id": "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752",
+          "link": "/government/organisations/office-for-product-safety-and-standards",
+          "parent_organisations": [
+            "department-for-business-innovation-science-and-trade"
+          ],
+          "superseded_organisations": [
+            "regulatory-delivery"
+          ],
+          "analytics_identifier": "OT1246",
+          "title": "Office for Product Safety and Standards",
+          "organisation_crest": "dbt",
+          "organisation_brand": "uk-trade-investment",
+          "child_organisations": [],
+          "logo_formatted_title": "Office for Product <br/>Safety &amp; Standards",
+          "slug": "office-for-product-safety-and-standards",
+          "public_timestamp": "2026-10-14T10:11:34Z"
+        }
+      ],
+      "index": "govuk",
+      "es_score": null,
+      "_id": "/product-safety-alerts-reports-recalls/product-recall-squeezy-dumplings-2606-0196",
+      "elasticsearch_type": "product_safety_alert_report_recall",
+      "document_type": "product_safety_alert_report_recall"
+    },
+    {
+      "description": "This is a Product Safety Alert from the Office for Product Safety and Standards (OPSS) for Baby Sleeping Bags. ",
+      "format": "product_safety_alert_report_recall",
+      "link": "/product-safety-alerts-reports-recalls/product-safety-alert-baby-sleeping-bags-psa9",
+      "organisations": [
+        {
+          "organisation_type": "sub_organisation",
+          "organisation_state": "live",
+          "superseding_organisations": [],
+          "acronym": "",
+          "content_id": "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752",
+          "link": "/government/organisations/office-for-product-safety-and-standards",
+          "parent_organisations": [
+            "department-for-business-innovation-science-and-trade"
+          ],
+          "superseded_organisations": [
+            "regulatory-delivery"
+          ],
+          "analytics_identifier": "OT1246",
+          "title": "Office for Product Safety and Standards",
+          "organisation_crest": "dbt",
+          "organisation_brand": "uk-trade-investment",
+          "child_organisations": [],
+          "logo_formatted_title": "Office for Product <br/>Safety &amp; Standards",
+          "slug": "office-for-product-safety-and-standards",
+          "public_timestamp": "2026-10-14T10:11:34Z"
+        }
+      ],
+      "public_timestamp": "2026-10-01T07:58:15Z",
+      "title": "Product Safety Alert: Baby Sleeping Bags (PSA9)",
+      "topical_events": [],
+      "organisation_content_ids": [
+        "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752"
+      ],
+      "expanded_organisations": [
+        {
+          "organisation_type": "sub_organisation",
+          "organisation_state": "live",
+          "superseding_organisations": [],
+          "acronym": "",
+          "content_id": "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752",
+          "link": "/government/organisations/office-for-product-safety-and-standards",
+          "parent_organisations": [
+            "department-for-business-innovation-science-and-trade"
+          ],
+          "superseded_organisations": [
+            "regulatory-delivery"
+          ],
+          "analytics_identifier": "OT1246",
+          "title": "Office for Product Safety and Standards",
+          "organisation_crest": "dbt",
+          "organisation_brand": "uk-trade-investment",
+          "child_organisations": [],
+          "logo_formatted_title": "Office for Product <br/>Safety &amp; Standards",
+          "slug": "office-for-product-safety-and-standards",
+          "public_timestamp": "2026-10-14T10:11:34Z"
+        }
+      ],
+      "index": "govuk",
+      "es_score": null,
+      "_id": "/product-safety-alerts-reports-recalls/product-safety-alert-baby-sleeping-bags-psa9",
+      "elasticsearch_type": "product_safety_alert_report_recall",
+      "document_type": "product_safety_alert_report_recall"
+    },
+    {
+      "description": "Product Safety Report for Apraise Professional Lash and Brow Tint (\"PPD Free\" Range) presenting a serious risk.",
+      "format": "product_safety_alert_report_recall",
+      "link": "/product-safety-alerts-reports-recalls/product-safety-report-apraise-professional-lash-and-brow-tint-2406-0099",
+      "organisations": [
+        {
+          "organisation_type": "sub_organisation",
+          "organisation_state": "live",
+          "superseding_organisations": [],
+          "acronym": "",
+          "content_id": "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752",
+          "link": "/government/organisations/office-for-product-safety-and-standards",
+          "parent_organisations": [
+            "department-for-business-innovation-science-and-trade"
+          ],
+          "superseded_organisations": [
+            "regulatory-delivery"
+          ],
+          "analytics_identifier": "OT1246",
+          "title": "Office for Product Safety and Standards",
+          "organisation_crest": "dbt",
+          "organisation_brand": "uk-trade-investment",
+          "child_organisations": [],
+          "logo_formatted_title": "Office for Product <br/>Safety &amp; Standards",
+          "slug": "office-for-product-safety-and-standards",
+          "public_timestamp": "2026-10-14T10:11:34Z"
+        }
+      ],
+      "public_timestamp": "2024-07-31T16:11:59Z",
+      "title": "Product Safety Report: Apraise Professional Lash and Brow Tint (\"PPD Free\" Range) (2406-0099)",
+      "topical_events": [],
+      "organisation_content_ids": [
+        "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752"
+      ],
+      "expanded_organisations": [
+        {
+          "organisation_type": "sub_organisation",
+          "organisation_state": "live",
+          "superseding_organisations": [],
+          "acronym": "",
+          "content_id": "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752",
+          "link": "/government/organisations/office-for-product-safety-and-standards",
+          "parent_organisations": [
+            "department-for-business-innovation-science-and-trade"
+          ],
+          "superseded_organisations": [
+            "regulatory-delivery"
+          ],
+          "analytics_identifier": "OT1246",
+          "title": "Office for Product Safety and Standards",
+          "organisation_crest": "dbt",
+          "organisation_brand": "uk-trade-investment",
+          "child_organisations": [],
+          "logo_formatted_title": "Office for Product <br/>Safety &amp; Standards",
+          "slug": "office-for-product-safety-and-standards",
+          "public_timestamp": "2026-10-14T10:11:34Z"
+        }
+      ],
+      "index": "govuk",
+      "es_score": null,
+      "_id": "/product-safety-alerts-reports-recalls/product-safety-report-apraise-professional-lash-and-brow-tint-2406-0099",
+      "elasticsearch_type": "product_safety_alert_report_recall",
+      "document_type": "product_safety_alert_report_recall"
+    },
+    {
+      "description": "Product Safety Report for Tesla Powerwall 2 presenting a risk of fire.",
+      "format": "product_safety_alert_report_recall",
+      "link": "/product-safety-alerts-reports-recalls/product-safety-report-tesla-powerwall-2-2609-0219",
+      "organisations": [
+        {
+          "organisation_type": "sub_organisation",
+          "organisation_state": "live",
+          "superseding_organisations": [],
+          "acronym": "",
+          "content_id": "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752",
+          "link": "/government/organisations/office-for-product-safety-and-standards",
+          "parent_organisations": [
+            "department-for-business-innovation-science-and-trade"
+          ],
+          "superseded_organisations": [
+            "regulatory-delivery"
+          ],
+          "analytics_identifier": "OT1246",
+          "title": "Office for Product Safety and Standards",
+          "organisation_crest": "dbt",
+          "organisation_brand": "uk-trade-investment",
+          "child_organisations": [],
+          "logo_formatted_title": "Office for Product <br/>Safety &amp; Standards",
+          "slug": "office-for-product-safety-and-standards",
+          "public_timestamp": "2026-10-14T10:11:34Z"
+        }
+      ],
+      "public_timestamp": "2026-09-28T15:35:05Z",
+      "title": "Product Safety Report: Tesla Powerwall 2 (2609-0219)",
+      "topical_events": [],
+      "organisation_content_ids": [
+        "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752"
+      ],
+      "expanded_organisations": [
+        {
+          "organisation_type": "sub_organisation",
+          "organisation_state": "live",
+          "superseding_organisations": [],
+          "acronym": "",
+          "content_id": "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752",
+          "link": "/government/organisations/office-for-product-safety-and-standards",
+          "parent_organisations": [
+            "department-for-business-innovation-science-and-trade"
+          ],
+          "superseded_organisations": [
+            "regulatory-delivery"
+          ],
+          "analytics_identifier": "OT1246",
+          "title": "Office for Product Safety and Standards",
+          "organisation_crest": "dbt",
+          "organisation_brand": "uk-trade-investment",
+          "child_organisations": [],
+          "logo_formatted_title": "Office for Product <br/>Safety &amp; Standards",
+          "slug": "office-for-product-safety-and-standards",
+          "public_timestamp": "2026-10-14T10:11:34Z"
+        }
+      ],
+      "index": "govuk",
+      "es_score": null,
+      "_id": "/product-safety-alerts-reports-recalls/product-safety-report-tesla-powerwall-2-2609-0219",
+      "elasticsearch_type": "product_safety_alert_report_recall",
+      "document_type": "product_safety_alert_report_recall"
+    },
+    {
+      "description": "Product Recall for Ancient Wisdom Bath Donut presenting a serious risk of choking. ",
+      "format": "product_safety_alert_report_recall",
+      "link": "/product-safety-alerts-reports-recalls/product-recall-ancient-wisdom-bath-donut-2610-0144",
+      "organisations": [
+        {
+          "organisation_type": "sub_organisation",
+          "organisation_state": "live",
+          "superseding_organisations": [],
+          "acronym": "",
+          "content_id": "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752",
+          "link": "/government/organisations/office-for-product-safety-and-standards",
+          "parent_organisations": [
+            "department-for-business-innovation-science-and-trade"
+          ],
+          "superseded_organisations": [
+            "regulatory-delivery"
+          ],
+          "analytics_identifier": "OT1246",
+          "title": "Office for Product Safety and Standards",
+          "organisation_crest": "dbt",
+          "organisation_brand": "uk-trade-investment",
+          "child_organisations": [],
+          "logo_formatted_title": "Office for Product <br/>Safety &amp; Standards",
+          "slug": "office-for-product-safety-and-standards",
+          "public_timestamp": "2026-10-14T10:11:34Z"
+        }
+      ],
+      "public_timestamp": "2026-11-02T11:51:29Z",
+      "title": "Product Recall: Ancient Wisdom Bath Donut (2610-0144)",
+      "topical_events": [],
+      "organisation_content_ids": [
+        "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752"
+      ],
+      "expanded_organisations": [
+        {
+          "organisation_type": "sub_organisation",
+          "organisation_state": "live",
+          "superseding_organisations": [],
+          "acronym": "",
+          "content_id": "a0ee18e7-9e1e-4ba1-aed5-f3f287dce752",
+          "link": "/government/organisations/office-for-product-safety-and-standards",
+          "parent_organisations": [
+            "department-for-business-innovation-science-and-trade"
+          ],
+          "superseded_organisations": [
+            "regulatory-delivery"
+          ],
+          "analytics_identifier": "OT1246",
+          "title": "Office for Product Safety and Standards",
+          "organisation_crest": "dbt",
+          "organisation_brand": "uk-trade-investment",
+          "child_organisations": [],
+          "logo_formatted_title": "Office for Product <br/>Safety &amp; Standards",
+          "slug": "office-for-product-safety-and-standards",
+          "public_timestamp": "2026-10-14T10:11:34Z"
+        }
+      ],
+      "index": "govuk",
+      "es_score": null,
+      "_id": "/product-safety-alerts-reports-recalls/product-recall-ancient-wisdom-bath-donut-2610-0144",
+      "elasticsearch_type": "product_safety_alert_report_recall",
+      "document_type": "product_safety_alert_report_recall"
+    }
+  ],
+  "total": 3831,
+  "start": 0,
+  "aggregates": {},
+  "suggested_queries": [],
+  "suggested_autocomplete": [],
+  "es_cluster": "A"
+}
