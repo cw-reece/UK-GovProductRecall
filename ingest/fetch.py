@@ -1,20 +1,13 @@
 import requests
-from ingest.reports import parse_metadata
 
 SEARCH = "https://www.gov.uk/api/search.json"
+CONTENT = "https://www.gov.uk/api/content"
 
 
-def fetch_a_report(url):
-    response = requests.get(url, timeout=10)
-    if response.status_code == 200:
-        data = response.json()
-        parsed = parse_metadata(data)
-
-        return parsed
-    else:
-        response.raise_for_status()
-
-    return None
+def fetch_a_report(path):
+    response = requests.get(CONTENT+path, timeout=10)
+    response.raise_for_status()
+    return response.json()
 
 
 def fetch_all_links():
@@ -23,7 +16,7 @@ def fetch_all_links():
 
     while True:
         params = {
-            "filter_format": "product_safety_report_recall",
+            "filter_format": "product_safety_alert_report_recall",
             "fields": "link",
             "count": 1000,
             "start": start
@@ -36,7 +29,7 @@ def fetch_all_links():
         for r in results:
             links.append(r["link"])
         start += len(results)
-        if start >= data["total"] or len["results"] == 0:
+        if start >= data["total"] or len(results) == 0:
             break
     return links
 
