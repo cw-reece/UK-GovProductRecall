@@ -36,5 +36,4 @@ def fetch_all_links():
 
 if __name__ == "__main__":
     links = fetch_all_links()
-    print(len(links))
-    print(links[:3])
+

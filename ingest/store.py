@@ -1,4 +1,4 @@
-from ingest.fetch import fetch_a_report
+from ingest.fetch import fetch_a_report, fetch_all_links
 from pathlib import Path
 import json
 
@@ -13,13 +13,15 @@ def store_a_report(path):
         json.dump(raw,f,indent=2)
     return file_path
 
+def store_all_reports(links):
+
+    for link in links:
+        store_a_report(link)
 
 
-
-
+    return len(links)
 
 if __name__ == "__main__":
-    saved = store_a_report(
-        "/product-safety-alerts-reports-recalls/product-safety-report-tesla-powerwall-2-2609-0219"
-    )
-    print(saved)
+    links = fetch_all_links()
+    saved = store_all_reports(links[:5])
+    print(saved)  # 5
