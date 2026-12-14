@@ -21,11 +21,12 @@ def store_a_report(path):
 
 
 def store_all_reports(links):
-    for link in links:
+    for i, link in enumerate(links, start=1):  # changed: adds a counter
+        if i % 100 == 0:  # new: progress every 100
+            print(f"{i} of {len(links)}")
         try:
             result = store_a_report(link)
         except requests.RequestException as e:
-            print(f"failed {link}: {e}")
             continue
         if result is not None:
             time.sleep(0.3)
@@ -37,6 +38,6 @@ if __name__ == "__main__":
     t0 = time.perf_counter()
     links = fetch_all_links()
     t1 = time.perf_counter()
-    store_all_reports(links[:5])
+    store_all_reports(links)
     t2 = time.perf_counter()
     print(f"links: {t1 - t0:.1f}s   store: {t2 - t1:.1f}s")
