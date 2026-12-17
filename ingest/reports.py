@@ -3,8 +3,6 @@
 Replace each `raise NotImplementedError` with your own code.
 Run one task at a time:
 
-    pytest tests/test_task1_titles.py
-    pytest tests/test_task2_metadata.py
 """
 from datetime import date
 import re
@@ -50,14 +48,9 @@ def product_name(title: str) -> str :
     """
     ref = psd_reference(title)
     marker = f"({ref})"
-    if ":" in title:
-        _, _, chopped_title = title.partition(": ")
-    else:
-        chopped_title = title
-    if "sold via " in chopped_title:
-        product, _, _ = chopped_title.partition(" sold via ")
-    else:
-        product = chopped_title
+    _, sep, rest = title.partition(": ")
+    chopped_title = rest if sep else title
+    product, _, _ = chopped_title.partition(" sold via ")
     product,_,_ = product.partition(marker)
     product = product.strip()
     return product
@@ -112,6 +105,3 @@ def parse_metadata(content: dict) -> dict:
     alert_date=alert_date)
 
     return product_safety_report
-
-def report_paths(page: dict) -> list[str]:
-    raise NotImplementedError
